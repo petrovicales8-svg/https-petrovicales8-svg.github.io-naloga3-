@@ -1,0 +1,32 @@
+﻿body {
+font-family: Arial, sans-serif;
+background-color: #ffccaa;
+margin: 20px;
+max-width: 900px;
+}
+h1 {
+    color: #1e8449;
+    border-bottom: 3px solid #1e8449;
+    padding-bottom: 10px;
+}
+.stavba {
+background-color: white;
+border: 1px solid #ccc;
+border-radius: 8px;
+padding: 20px;
+margin-bottom: 20px;
+box-shadow: 0 2px 4px rgba(30,132,73,1);
+}
+.stavba h2 {
+color: #1e8449;
+margin-top: 0;
+}
+.lokacija {
+background-color: #ffccaa;
+padding: 10px;
+border-left: 4px solid #1e8449;
+margin: 10px 0;
+}
+strong {
+color: #333;
+}
